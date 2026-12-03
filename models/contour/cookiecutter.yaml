@@ -3,6 +3,6 @@ default_context:
   author_name: Sambhav Kothari
   author_email: sambhavs.email@gmail.com
   crd_namespace: ''
-  crd_urls: https://raw.githubusercontent.com/projectcontour/contour/refs/tags/v1.33.7/examples/contour/01-crds.yaml
-  versions: "'1.33.7'"
+  crd_urls: https://raw.githubusercontent.com/projectcontour/contour/refs/tags/v1.33.8/examples/contour/01-crds.yaml
+  versions: "'1.33.8'"
   version_replacement_sed: refs/tags/v
