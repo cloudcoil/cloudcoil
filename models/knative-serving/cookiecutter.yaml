@@ -3,6 +3,6 @@ default_context:
   author_name: Sambhav Kothari
   author_email: sambhavs.email@gmail.com
   crd_namespace: ''
-  crd_urls: https://github.com/knative/serving/releases/download/knative-v1.23.0/serving-crds.yaml
-  versions: "'1.23.0'"
+  crd_urls: https://github.com/knative/serving/releases/download/knative-v1.24.2/serving-crds.yaml
+  versions: "'1.24.2'"
   version_replacement_sed: releases/download/knative-v
